@@ -43,6 +43,12 @@ Práctica de administración de sistemas sobre **Ubuntu Server** en **VirtualBox
 
 ## 2. Fase 0: Equipos y preparación de la MV
 
+### Captura de referencia del enunciado
+
+![Captura de referencia con requisitos técnicos, reparto del equipo y preparación de SSH](capturas/imagen-direccion-url.webp)
+
+*La captura se conserva como referencia visual de los requisitos y pasos iniciales.*
+
 ### Reparto del equipo (3 personas)
 
 - Persona 1: almacenamiento (Fase 1).
