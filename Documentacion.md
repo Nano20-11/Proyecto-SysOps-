@@ -47,7 +47,6 @@ Equipos de 3 personas. Reparto sugerido:
 | 2       | Auditoría e instalación (Fase 2) |
 | 3       | Backups y nube (Fases 3 y 4)     |
 
-La memoria la revisan entre todos.
 
 ---
 
